@@ -34,7 +34,7 @@ MongoDb está disponible para los diferentes sistemas operativos que existen act
 **Verificación**
 Es importante verificar la correcta instalación de MongoDb en el computador. Para poder comprobar se debe abrir una nueva terminal y ejecutar mongo para conectar con el servidor MongoDB y verificar que se ha instalado correctamente.
 
-Instalación en macOS
+## Instalación en macOS
 
 1. Paso 1: Usar Homebrew
 Si no se tiene instalado Homebrew instalado, se lo puede descargar a Homebrew siguiendo las instrucciones en [brew.sh](https://brew.sh/).
