@@ -1,5 +1,5 @@
 # Instalación de Mongo Db
-![Imagen del Logo de MongoDb]()
+![Imagen del Logo de MongoDb](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-RoninCarrion/blob/main/Imagenes/logoMongo.png?raw=true)
 
 ## Definición
 MongoDb es una base de datos no relacional denominada de código abierto que permite almacenar una gran cantidad de datos de manera eficiente debido a que trabaja bajo el concepto de datos orientada a documentos, lo cual, a diferencia de las bases de datos tradicionales lo hace diferente, haciendo uso de una estructura similar a un Json, ofreciendo un características favorables para almacenar datos no estructurados o semi-estructurados.
