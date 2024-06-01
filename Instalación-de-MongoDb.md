@@ -64,7 +64,9 @@ Para una correcta instalación es necesario verificar la misma, se lo puede real
 `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`
 
 3. Paso 3: Actualizar e instalar
+
 `sudo apt-get update`
+
 `sudo apt-get install -y mongodb-org`
 
 4. Paso 4: Iniciar MongoDb
@@ -72,6 +74,12 @@ Para una correcta instalación es necesario verificar la misma, se lo puede real
 
 **Verificación**
 Es necesario que después de la instalación, se haga la verificación de esta para asegurarnos de que MongoDb esté corriendo sin problema en el computador. Lo podemos realizar mediante el comando `mongo`.
+
+## Bibliogafía
+
+* MongoDB, Inc. (n.d.). Install MongoDB. Retrieved from [MongoDB Documentation](https://docs.mongodb.com/manual/installation/)
+* Brew.sh. (n.d.). The Homebrew Package Manager. Retrieved from [Homebrew](https://brew.sh/)
+* DigitalOcean. (n.d.). How to Install MongoDB on Ubuntu. Retrieved from DigitalOcean Community
 
 
 
