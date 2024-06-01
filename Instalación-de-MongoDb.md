@@ -5,8 +5,7 @@
 MongoDb es una base de datos no relacional denominada de código abierto que permite almacenar una gran cantidad de datos de manera eficiente debido a que trabaja bajo el concepto de datos orientada a documentos, lo cual, a diferencia de las bases de datos tradicionales lo hace diferente, haciendo uso de una estructura similar a un Json, ofreciendo un características favorables para almacenar datos no estructurados o semi-estructurados.
 
 ### Características principales de MongoDb
-* Orientación a Documentos: Los datos se almacenan en documentos BSON (Binary JSON), lo que facilita la representación de estructuras de datos complejas de una manera intuitiva y alineada con los objetos en los lenguajes de programación modernos.
-
+* Orientación a Documentos
 * Esquema Flexible
 * Escalabilidad Horizontal
 * Alta Disponibilidad
@@ -59,5 +58,21 @@ Para una correcta instalación es necesario verificar la misma, se lo puede real
 1. Paso 1: Importación de clave pública
 
 `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`
+
+2. Paso 2: Crear del archivo de lista de paquetes
+
+`echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`
+
+3. Paso 3: Actualizar e instalar
+`sudo apt-get update`
+`sudo apt-get install -y mongodb-org`
+
+4. Paso 4: Iniciar MongoDb
+`sudo systemctl start mongod`
+
+**Verificación**
+Es necesario que después de la instalación, se haga la verificación de esta para asegurarnos de que MongoDb esté corriendo sin problema en el computador. Lo podemos realizar mediante el comando `mongo`.
+
+
 
 
