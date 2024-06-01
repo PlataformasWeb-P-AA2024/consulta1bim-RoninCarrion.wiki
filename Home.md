@@ -14,3 +14,27 @@ MongoDb es una base de datos no relacional denominada de código abierto que per
 * Alta Disponibilidad: Mediante el uso de réplicas y mecanismos de failover, MongoDB garantiza la continuidad del servicio incluso en caso de fallos de hardware.
 
 * Consultas Ricas: Soporta consultas ad hoc, índices secundarios, búsquedas de texto, agregaciones y operaciones geoespaciales.
+
+## Instalación de MongoDb
+MongoDb está disponible para los diferentes sistemas operativos que existen actualmente, en esta wiki nos vamos a enfocar en los sistemas operativos más utilizados.
+
+### Instalación en Windows 
+1. Paso 1: Descargar el Instalador
+* Visita el [sitio oficial de MongoDB](https://www.mongodb.com/try/download/community).
+* Selecciona la versión compatible con tu sistema operativo.
+* Descarga el instalador .msi.
+
+2. Paso 2: Ejecutar el Instalador
+* Abre el archivo descargado.
+* Sigue las instrucciones del instalador:
+* Acepta los términos de la licencia.
+* Selecciona el tipo de instalación (Completa o Personalizada).
+* Configura el servicio de MongoDB.
+3. Paso 3: Configuración Post-Instalación
+* Agrega el directorio bin de MongoDB a la variable de entorno PATH.
+* Crea las carpetas data\db en la raíz de tu disco (C:\).
+* Ejecuta mongod.exe desde la línea de comandos para iniciar el servidor.
+
+**Verificación**
+Es importante verificar la correcta instalación de MongoDb en el computador. Para poder comprobar se debe abrir una nueva terminal y ejecutar mongo para conectar con el servidor MongoDB y verificar que se ha instalado correctamente.
+
