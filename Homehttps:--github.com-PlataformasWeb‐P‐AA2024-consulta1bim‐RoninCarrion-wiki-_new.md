@@ -57,6 +57,7 @@ Para una correcta instalación es necesario verificar la misma, se lo puede real
 ### Instalación en Linux
 
 1. Paso 1: Importación de clave pública
+
 `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`
 
 
