@@ -79,7 +79,7 @@ Es necesario que después de la instalación, se haga la verificación de esta p
 
 * MongoDB, Inc. (n.d.). Install MongoDB. Retrieved from [MongoDB Documentation](https://docs.mongodb.com/manual/installation/)
 * Brew.sh. (n.d.). The Homebrew Package Manager. Retrieved from [Homebrew](https://brew.sh/)
-* DigitalOcean. (n.d.). How to Install MongoDB on Ubuntu. Retrieved from DigitalOcean Community
+* DigitalOcean. (n.d.). How to Install MongoDB on Ubuntu. Retrieved from [DigitalOcean] Community(https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-20-04-es)
 
 
 
