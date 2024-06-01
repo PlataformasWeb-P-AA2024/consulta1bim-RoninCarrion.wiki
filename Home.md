@@ -7,13 +7,10 @@ MongoDb es una base de datos no relacional denominada de código abierto que per
 ### Características principales de MongoDb
 * Orientación a Documentos: Los datos se almacenan en documentos BSON (Binary JSON), lo que facilita la representación de estructuras de datos complejas de una manera intuitiva y alineada con los objetos en los lenguajes de programación modernos.
 
-* Esquema Flexible: MongoDB no impone un esquema fijo, permitiendo que los documentos en una misma colección puedan tener diferentes campos y estructuras, lo que facilita la evolución de las aplicaciones y la adaptación a nuevos requisitos.
-
-* Escalabilidad Horizontal: MongoDB está diseñado para ser distribuido, permitiendo el sharding (particionamiento de datos) y la replicación para soportar grandes volúmenes de datos y alta disponibilidad.
-
-* Alta Disponibilidad: Mediante el uso de réplicas y mecanismos de failover, MongoDB garantiza la continuidad del servicio incluso en caso de fallos de hardware.
-
-* Consultas Ricas: Soporta consultas ad hoc, índices secundarios, búsquedas de texto, agregaciones y operaciones geoespaciales.
+* Esquema Flexible
+* Escalabilidad Horizontal
+* Alta Disponibilidad
+* Consultas Ricas
 
 ## Instalación de MongoDb
 MongoDb está disponible para los diferentes sistemas operativos que existen actualmente, en esta wiki nos vamos a enfocar en los sistemas operativos más utilizados.
@@ -44,4 +41,22 @@ Instalación en macOS
 Si no se tiene instalado Homebrew instalado, se lo puede descargar a Homebrew siguiendo las instrucciones en [brew.sh](https://brew.sh/).
 
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+
+2. Paso 2: Instalar MongoDB
+
+`brew tap mongodb/brew`
+`brew install mongodb-community`
+
+3. Paso 3: Iniciar MongoDb
+
+`brew services start mongodb/brew/mongodb-community`
+
+**Verificación**
+Para una correcta instalación es necesario verificar la misma, se lo puede realizar fácilmente abriendo una nueva terminal y ejecutando mongo para conectar con el servidor MongoDB y verificar que se ha instalado correctamente.
+
+### Instalación en Linux
+
+1. Paso 1: Importación de clave pública
+`wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`
+
 
